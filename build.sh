@@ -23,7 +23,7 @@ mkdir -p "$OUT/res" "$OUT/classes" "$OUT/dex"
   -I "$ANDROID_JAR" \
   --java "$OUT/gen" \
   --min-sdk-version 26 --target-sdk-version 34 \
-  --version-code 21 --version-name 1.2.2 \
+  --version-code "${VERSION_CODE:-22}" --version-name "${VERSION_NAME:-1.0.0}" \
   -o "$OUT/app-unsigned.apk" \
   "$OUT/res/res.zip"
 
