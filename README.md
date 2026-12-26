@@ -6,7 +6,9 @@
 
 ## 下载
 
-最新版 **v1.0.0**：到 [GitHub Releases](https://github.com/freebai/powerkey-assistant/releases) 下载 `powerkey-assistant-v1.0.0.apk`，点开安装即可（debug 签名，系统提示未知来源时允许安装）。
+**[⬇ 直接下载 APK（v1.0.0）](https://github.com/freebai/powerkey-assistant/releases/download/v1.0.0/powerkey-assistant-v1.0.0.apk)**，点开安装即可（debug 签名，系统提示未知来源时允许安装）。
+
+全部版本见 [GitHub Releases](https://github.com/freebai/powerkey-assistant/releases)。
 
 ## 它解决什么问题
 
